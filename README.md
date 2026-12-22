@@ -1,6 +1,6 @@
-# The Apostolic Bible — downloadable assets
+#OLD REPOSITORY
 
-MAIN SITE: https://apostolic-bible.ysys9.chatgpt.site
+NEW MAIN SITE: https://apostolicbible.github.io/
 
 - apostolic-bible.pdf: complete English edition, single column.
 - apostolic-bible.txt and llms-full.txt: complete English text.
