@@ -1,6 +1,6 @@
 MAIN URL: https://apostolic-bible.ysys9.chatgpt.site
 PAGES URL: https://apostolicbible.github.io/
-
+UPDATED PROJECT REPOSITORY: https://github.com/apostolicbible/apostolicbible.github.io
 - apostolic-bible.pdf: complete English edition, single column.
 - apostolic-bible.txt and llms-full.txt: complete English text.
 - bible.json: ordered English records for all 87 books.
