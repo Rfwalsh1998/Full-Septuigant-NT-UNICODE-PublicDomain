@@ -14,6 +14,12 @@ UPDATED PROJECT REPOSITORY: https://github.com/apostolicbible/apostolicbible.git
 
 The original URLs remain intact in website metadata. Files retain their original directory structure and contents. The archive contains every deployed website asset, plus this README, LICENSE and SHA256SUMS. No account credentials or Git history is included.
 
+Translation by Father Michael Walsh
+
+Contact: fathermichaelwalsh@gmail.com
+
+YouTube (Holy Mass live streams, prayer videos, etc.): https://youtube.com/@michael_walsh
+
 ## Rights
 
 Free and unencumbered translation released into the public domain. See LICENSE for the full dedication. No attribution or reproduction of the license is required.
